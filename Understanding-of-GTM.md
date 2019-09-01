@@ -21,7 +21,10 @@ for filter, signal characteristic measurement, and time-out detection.
 SPE is designed for use as a convenient BLDC driver with input pattern detection and output pattern control.
 In a precise driver application, DPLL is used to increase the phase related pulse.
 
-
+Each channel of TOM offers 2 Counter Compare Units (CCU).
+− Each CCU has a compare register (CMx).
+− CCU0_CM0 is used to control the period of PWM.
+− CCU1_CM1 used to control the duty.
 
 ![image1](image/Gtm_SetTomComareValCm1.PNG)@ ifxGtm_regdef.h
 
