@@ -1,3 +1,7 @@
+1. What we need to do is feedback the Hall signals to the MCU and generate the corresponding driver signals for AH, AL ... CH and CL.
+홀센서 신호를 받아 6개의 드라이버 신호 (AH, AL, BH, BL, CH, CL)를 받는 코드.
+
+
 ![image1](image/Gtm_SetTomComareValCm1.PNG)@ ifxGtm_regdef.h
 
 /** \brief  TOM channel objects */
