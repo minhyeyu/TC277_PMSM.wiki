@@ -1,11 +1,10 @@
 1. What we need to do is feedback the Hall signals to the MCU and generate the corresponding driver signals for AH, AL ... CH and CL.
-
-홀센서 신호를 받아 6개의 드라이버 신호 (AH, AL, BH, BL, CH, CL)를 받는 코드.
+__홀센서 신호를 받아 6개의 드라이버 신호 (AH, AL, BH, BL, CH, CL)를 받는 코드.
 
 
 ![image1](image/Gtm_SetTomComareValCm1.PNG)@ ifxGtm_regdef.h
 
-/** \brief  TOM channel objects */
+`/** \brief  TOM channel objects */
 
 typedef volatile struct _Ifx_GTM_TOM_CH
 {
@@ -21,5 +20,5 @@ typedef volatile struct _Ifx_GTM_TOM_CH
     Ifx_GTM_TOM_CH_IRQ_FORCINT IRQ_FORCINT; /**< \brief 24, TOM Channel Software Interrupt Generation Register */
     Ifx_GTM_TOM_CH_IRQ_MODE IRQ_MODE;       /**< \brief 28, TOM IRQ Mode Configuration Register */
     unsigned char reserved_2C[4];           /**< \brief 2C, \internal Reserved */
-} Ifx_GTM_TOM_CH;
+} Ifx_GTM_TOM_CH;`
 
