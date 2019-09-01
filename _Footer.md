@@ -1,0 +1,1 @@
+![1](image/Gtm_SetTomComareValCm1.PNG)
