@@ -10,6 +10,8 @@ speed coincide with the given speed reference.
  The commutation logic module controls the rotor synchronous to the rolling magnet of the stator. The
 Inverter is a converter to drive the BLDC motor rotation.
 
+3. The GTM is a very useful module for a motor driver:
+
 ![image1](image/Gtm_SetTomComareValCm1.PNG)@ ifxGtm_regdef.h
 
 ``/** \brief  TOM channel objects */`
