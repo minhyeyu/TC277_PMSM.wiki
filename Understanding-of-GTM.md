@@ -12,6 +12,15 @@ Inverter is a converter to drive the BLDC motor rotation.
 
 3. The GTM is a very useful module for a motor driver:
 The GTM module in AURIX is designed to unload the CPU or a peripheral core from a high interrupt load.
+After being initialized by the CPU, most tasks are handled by hardware in the GTM. Its registers all work with
+the system clock, but counters can be configured to work with its own clock.
+The GTM provides a Clock Management Unit (CMU) to manage clock for each sub-module and provides a
+TBU sub-module for time stamp or phase stamp (counting with phase clock) capture.
+The TOMs and ATOMs have a lot of counters for PWM generation, while TIMs also provide several counters
+for filter, signal characteristic measurement, and time-out detection.
+SPE is designed for use as a convenient BLDC driver with input pattern detection and output pattern control.
+In a precise driver application, DPLL is used to increase the phase related pulse.
+
 
 
 ![image1](image/Gtm_SetTomComareValCm1.PNG)@ ifxGtm_regdef.h
