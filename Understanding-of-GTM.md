@@ -11,6 +11,8 @@ speed coincide with the given speed reference.
 Inverter is a converter to drive the BLDC motor rotation.
 
 3. The GTM is a very useful module for a motor driver:
+The GTM module in AURIX is designed to unload the CPU or a peripheral core from a high interrupt load.
+
 
 ![image1](image/Gtm_SetTomComareValCm1.PNG)@ ifxGtm_regdef.h
 
