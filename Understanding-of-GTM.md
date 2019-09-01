@@ -1,4 +1,4 @@
-@ ifxGtm_regdef.h
+![image1](image/Gtm_SetTomComareValCm1.PNG)@ ifxGtm_regdef.h
 
 /** \brief  TOM channel objects */
 
