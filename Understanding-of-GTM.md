@@ -1,11 +1,10 @@
-"CM1":image/Gtm_SetTomComareValCm1.PNG
 @ ifxGtm_regdef.h
 
 /** \brief  TOM channel objects */
 
 typedef volatile struct _Ifx_GTM_TOM_CH
 {
-    Ifx_GTM_TOM_CH_CTRL CTRL;               /**< \brief 0, TOM Channel Control Register�� */
+    Ifx_GTM_TOM_CH_CTRL CTRL;               /**< \brief 0, TOM Channel Control Register*/
     Ifx_GTM_TOM_CH_SR0 SR0;                 /**< \brief 4, TOM Channel CCU0 Compare Shadow Register */
     Ifx_GTM_TOM_CH_SR1 SR1;                 /**< \brief 8, TOM Channel CCU1 Compare Shadow Register */
     Ifx_GTM_TOM_CH_CM0 CM0;                 /**< \brief C, TOM Channel CCU0 Compare Register */
